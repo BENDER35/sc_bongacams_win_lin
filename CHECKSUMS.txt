@@ -1,0 +1,5 @@
+# SHA256 de los artefactos de la release v1.0.0
+# SHA256 of the v1.0.0 release assets
+#------------------------------------------------------------
+45e3dff769db11ddf56f5b8b5b0e22d0d19e7859538fe09b16344af7f7f6c5f3  sc_bongacams_win_lin_v1.0.0.zip
+5d7e6f83a6bc5c78a71ea397bb695ac4ba2e72352af8aea3a78954b6d7927a4f  install_bongacams.ps1
